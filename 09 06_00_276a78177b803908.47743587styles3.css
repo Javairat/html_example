@@ -1,0 +1,26 @@
+a {
+    color: #0066cc;
+    text-decoration: underline;
+}
+
+.red {
+    color: red;
+}
+
+.green {
+    color: green;
+}
+
+.italic {
+    font-style: italic;
+    font-weight: normal;
+}
+
+.bold {
+    font-weight: bold;
+    font-style: normal;
+}
+
+.blue {
+    color: blue;
+}

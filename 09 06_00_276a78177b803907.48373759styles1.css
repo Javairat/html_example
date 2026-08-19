@@ -1,0 +1,19 @@
+a {
+    color: #0066cc;
+    text-decoration: underline;
+}
+
+.bold {
+    font-weight: bold;
+    font-style: normal;
+}
+
+.bold-italic {
+    font-weight: bold;
+    font-style: italic;
+}
+
+.italic {
+    font-weight: normal;
+    font-style: italic;
+}
